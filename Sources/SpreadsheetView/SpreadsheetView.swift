@@ -312,6 +312,10 @@ public class SpreadsheetView: UIView {
         return overlayView
     }
 
+    public var canvasView: UIView {
+        tableView
+    }
+
     var layoutProperties = LayoutProperties()
 
     let rootView = UIScrollView()
