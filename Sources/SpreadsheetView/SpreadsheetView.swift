@@ -318,7 +318,7 @@ public class SpreadsheetView: UIView {
 
     var layoutProperties = LayoutProperties()
 
-    let rootView = UIScrollView()
+    public let rootView = UIScrollView()
     let overlayView = UIScrollView()
 
     let columnHeaderView = ScrollView()
