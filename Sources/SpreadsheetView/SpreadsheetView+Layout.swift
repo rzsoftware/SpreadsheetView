@@ -170,7 +170,8 @@ extension SpreadsheetView {
             fatalError("`frozenRows(in:) must return a value less than or equal to `numberOfRows(in:)`")
         }
 
-        let mergedCells = dataSource.mergedCells(in: self)
+        // `CellRange` guarantees `from <= to`, so a non-negative `from` keeps the whole range at or above index 0.
+        let mergedCells = dataSource.mergedCells(in: self).filter { $0.from.column >= 0 && $0.from.row >= 0 }
         let mergedCellLayouts: [Location: CellRange] = { () in
             var layouts = [Location: CellRange]()
             for mergedCell in mergedCells {
