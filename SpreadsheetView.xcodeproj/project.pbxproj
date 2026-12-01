@@ -29,6 +29,7 @@
 		OBJ_111 /* HelperObjects.swift in Sources */ = {isa = PBXBuildFile; fileRef = OBJ_42 /* HelperObjects.swift */; };
 		OBJ_112 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = OBJ_44 /* AppDelegate.swift */; };
 		OBJ_113 /* MergedCellTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = OBJ_45 /* MergedCellTests.swift */; };
+		OBJ_124 /* NegativeMergeIndexTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = OBJ_123 /* NegativeMergeIndexTests.swift */; };
 		OBJ_114 /* PerformanceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = OBJ_46 /* PerformanceTests.swift */; };
 		OBJ_115 /* ScrollTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = OBJ_47 /* ScrollTests.swift */; };
 		OBJ_116 /* SelectionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = OBJ_48 /* SelectionTests.swift */; };
@@ -116,6 +117,7 @@
 		OBJ_42 /* HelperObjects.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelperObjects.swift; sourceTree = "<group>"; };
 		OBJ_44 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		OBJ_45 /* MergedCellTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MergedCellTests.swift; sourceTree = "<group>"; };
+		OBJ_123 /* NegativeMergeIndexTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NegativeMergeIndexTests.swift; sourceTree = "<group>"; };
 		OBJ_46 /* PerformanceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PerformanceTests.swift; sourceTree = "<group>"; };
 		OBJ_47 /* ScrollTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScrollTests.swift; sourceTree = "<group>"; };
 		OBJ_48 /* SelectionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectionTests.swift; sourceTree = "<group>"; };
@@ -180,6 +182,7 @@
 				OBJ_42 /* HelperObjects.swift */,
 				OBJ_43 /* HostApp */,
 				OBJ_45 /* MergedCellTests.swift */,
+				OBJ_123 /* NegativeMergeIndexTests.swift */,
 				OBJ_46 /* PerformanceTests.swift */,
 				OBJ_47 /* ScrollTests.swift */,
 				OBJ_48 /* SelectionTests.swift */,
@@ -362,6 +365,7 @@
 				OBJ_111 /* HelperObjects.swift in Sources */,
 				OBJ_112 /* AppDelegate.swift in Sources */,
 				OBJ_113 /* MergedCellTests.swift in Sources */,
+				OBJ_124 /* NegativeMergeIndexTests.swift in Sources */,
 				OBJ_114 /* PerformanceTests.swift in Sources */,
 				OBJ_115 /* ScrollTests.swift in Sources */,
 				OBJ_116 /* SelectionTests.swift in Sources */,
